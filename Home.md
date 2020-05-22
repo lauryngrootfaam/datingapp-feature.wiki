@@ -1,6 +1,6 @@
 Welcome to the datingapp-feature wiki!
 
-_Dit is de tweede repository dat ik heb aan gemaakt (in de eerste staat wel de feedback van week 1 & 2; [oude (foute) repo](https://github.com/lauryngrootfaam/datingapp))_
+_Dit is de tweede repository die ik heb aangemaakt (in de oude repo staat wel feedback: [oude (foute) repo])(https://github.com/lauryngrootfaam/datingapp))_
 
 
 # Frontend
