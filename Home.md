@@ -4,10 +4,9 @@ _Dit is de tweede repository die ik heb aangemaakt (in de oude repo staat wel fe
 
 
 # Frontend
-* [Progressive enhancement](https://github.com/lauryngrootfaam/datingapp/wiki/Progressive-enhancement)
+* [Progressive Enhancement](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Progressive-enhancement)
 
 # Backend
-* [Package & serve](https://github.com/lauryngrootfaam/datingapp/wiki/Package-and-Serve)
 
 # Project tech
 
