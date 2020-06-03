@@ -6,4 +6,9 @@
 ![hoofdpagina wireframe](https://github.com/lauryngrootfaam/datingapp-feature/blob/master/afbeeldingen-project/wireframe1.jpg)
 
 
-## 2. 
+## 2.1 Inschrijfpagina
+
+![inschrijfpagina wireframe](https://github.com/lauryngrootfaam/datingapp-feature/blob/master/afbeeldingen-project/wireframe2.jpg) 
+
+
+## 2.2 
