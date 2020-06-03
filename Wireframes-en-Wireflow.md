@@ -11,4 +11,6 @@
 ![inschrijfpagina wireframe](https://github.com/lauryngrootfaam/datingapp-feature/blob/master/afbeeldingen-project/wireframe2.jpg) 
 
 
-## 2.2 
+## 2.2 Inlogpagina
+
+![inlogpagina wireflow](https://github.com/lauryngrootfaam/datingapp-feature/blob/master/afbeeldingen-project/wireframe3.jpg)
