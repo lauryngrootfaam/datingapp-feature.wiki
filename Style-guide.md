@@ -7,7 +7,7 @@ Een overzicht van mijn algemene style guide:
 ## Kleurenpalette
 
 Ik heb gekozen om voor de website en mijn feature zachte rode, witte en roze kleuren te gebruiken.
-Ik heb specifiek gekozen voor deze kleuren, omdat deze kleuren volgens de kleurenpsychologie(Steven Gans, 2019) staan voor:
+Ik heb specifiek gekozen voor deze kleuren, omdat deze kleuren volgens kleurenpsychologie(Steven Gans, 2019) staan voor:
 - Liefde, excitement, romantisch, aardig zijn.
 
 Daarnaast heb ik ervoor gekozen om een donkere(zwarte kleur) te gebruiken als achtergrond kleur, zodat de andere kleuren opvallen en er goed uitkomen. 
