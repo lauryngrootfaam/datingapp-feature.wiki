@@ -15,6 +15,7 @@ Mijn logo is een hartje voor de voor de hand liggende reden dat het over liefde 
 
 ## Fonts
 ![fonts](https://github.com/lauryngrootfaam/datingapp-feature/blob/master/afbeeldingen-project/Middel%201planning1.png)
+
 Ik gebruik twee soorten lettertype namelijk de "Bebas Neue Regular' en het lettertype "Acumin Variable Concept".
 
 ## Iconen
