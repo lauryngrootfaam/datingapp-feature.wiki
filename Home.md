@@ -11,7 +11,7 @@ _Dit is de tweede repository die ik heb aangemaakt (in de oude repo staat wel fe
 # Project tech
 * [Benchmark](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Benchmarking)
 * [Style guide](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Style-guide)
-
+* [Jobstory](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Jobstory)
 
 # Feedback
 * [Feedback week3](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Feedback-week-3---by-michaeldzjap)
