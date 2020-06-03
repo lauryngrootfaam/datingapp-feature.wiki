@@ -36,3 +36,4 @@ De iconen hebben net als het logo geen strakke randen om het een speels effect t
 ## Bronnen
 
 * Gans, S. (2019, 17 juli). Color Psychology: Does It Affect How You Feel? Geraadpleegd op 13 mei 2020, van https://www.verywellmind.com/color-psychology-2795824
+* commes des garcon. (z.d.). Commes des garcons [logo]. Geraadpleegd van https://i.pinimg.com/originals/a5/01/3f/a5013f01e7ba22365345d6e7b7dc0425.jpg
