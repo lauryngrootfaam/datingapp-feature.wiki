@@ -12,6 +12,7 @@ Daarnaast heb ik ervoor gekozen om een donkere(zwarte kleur) te gebruiken als ac
 
 ## Logo
 ![logo](https://github.com/lauryngrootfaam/datingapp-feature/blob/master/afbeeldingen-project/logo.png)
+
 Mijn logo is een hartje voor de voor de hand liggende reden dat het over liefde gaat. Het logo heeft de kleuren van de huisstijl rood, roze en wit. De randjes zijn niet helemaal strak, ik heb dit expres gedaan, zodat het een speels gevoel geeft. Dit logo is gebaseerd op het Commes des Garçon logo.
 
 ## Fonts
@@ -20,12 +21,9 @@ Mijn logo is een hartje voor de voor de hand liggende reden dat het over liefde 
 Ik gebruik twee soorten lettertype namelijk de "Bebas Neue Regular' en het lettertype "Acumin Variable Concept".
 
 ## Iconen
-(foto van iconen)
+![icons](https://github.com/lauryngrootfaam/datingapp-feature/blob/master/afbeeldingen-project/icons.png)
 
 De iconen hebben net als het logo geen strakke randen om het een speels effect te geven.
-
-
-
 
 
 
