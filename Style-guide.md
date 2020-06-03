@@ -15,6 +15,7 @@ Daarnaast heb ik ervoor gekozen om een donkere(zwarte kleur) te gebruiken als ac
 
 ## Logo
 (foto van logo)
+![logo](https://github.com/lauryngrootfaam/datingapp-feature/blob/master/afbeeldingen-project/dalove.png)
 Mijn logo is een hartje voor de voor de hand liggende reden dat het over liefde gaat. Het logo heeft de kleuren van de huisstijl rood, roze en wit. De randjes zijn niet helemaal strak, ik heb dit expres gedaan, zodat het een speels gevoel geeft. Dit logo is gebaseerd op het Commes des Garçon logo.
 
 ## Fonts
