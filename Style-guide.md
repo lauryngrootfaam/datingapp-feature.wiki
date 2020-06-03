@@ -16,7 +16,7 @@ Daarnaast heb ik ervoor gekozen om een donkere(zwarte kleur) te gebruiken als ac
 ## Logo
 ![logo](https://github.com/lauryngrootfaam/datingapp-feature/blob/master/afbeeldingen-project/logo.png)
 
-Mijn logo is een hartje voor de voor de hand liggende reden dat het over liefde gaat. Het logo heeft de kleuren van de huisstijl rood, roze en wit. De randjes zijn niet helemaal strak, ik heb dit expres gedaan, zodat het een speels gevoel geeft. Dit logo is gebaseerd op het Commes des Garçon logo.
+Mijn logo is een hartje voor de voor de hand liggende reden dat het over liefde gaat. Het logo heeft de kleuren van de huisstijl rood, roze en wit. De randjes zijn niet helemaal strak, ik heb dit expres gedaan, zodat er een speels effect ontstaat. Dit logo is gebaseerd op het Commes des Garçon logo. Mijn doelgroep zijn studenten en commes des garcon is een populair merk onder deze doelgroep.
 
 
 ## Fonts
