@@ -1,3 +1,5 @@
+Welcome to the datingapp-feature wiki!
+
 # Frontend
 * [Progressive Enhancement](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Progressive-enhancement)
 
@@ -6,3 +8,9 @@
 # Project tech
 * [Benchmark](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Benchmarking)
 * [Style guide](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Style-guide)
+* [Jobstory](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Jobstory)
+* [Wireframes en wireflow](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Wireframes-en-Wireflow)
+* [Onderzoek webdevelopment](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Onderzoek-webdevelopment)
+
+# Feedback
+* [Feedback week3](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Feedback-week-3---by-michaeldzjap)
