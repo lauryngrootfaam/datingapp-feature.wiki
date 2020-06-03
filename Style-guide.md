@@ -11,6 +11,7 @@ Ik heb specifiek gekozen voor deze kleuren, omdat deze kleuren volgens de kleure
 Daarnaast heb ik ervoor gekozen om een donkere(zwarte kleur) te gebruiken als achtergrond kleur, zodat de andere kleuren opvallen en er goed uitkomen. 
 
 ## Logo
+![logo](https://github.com/lauryngrootfaam/datingapp-feature/blob/master/afbeeldingen-project/logo.png)
 Mijn logo is een hartje voor de voor de hand liggende reden dat het over liefde gaat. Het logo heeft de kleuren van de huisstijl rood, roze en wit. De randjes zijn niet helemaal strak, ik heb dit expres gedaan, zodat het een speels gevoel geeft. Dit logo is gebaseerd op het Commes des Garçon logo.
 
 ## Fonts
