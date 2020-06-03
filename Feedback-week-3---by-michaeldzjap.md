@@ -1,0 +1,14 @@
+# Job Story
+Voordat ik het vergeet; zou je je job story ook nog in je wiki willen zetten? Hij moet daar uiteindelijk wel in terug te vinden zijn. De essentie van je job story is wel in orde. Ik zou hem alleen iets anders proberen te verwoorden om hem zo iets duidelijker te krijgen. Bijvoorbeeld iets als: "Wanneer ik een account aanmaak, wil ik er zeker van zijn dat mijn gegevens op een betrouwbare en veilige manier worden behandeld, zodat ik mij geen zorgen hoef te maken over een mogelijke schending van mijn privacy." Op die manier is hij puur vanuit en gebruikersbehoefte beredeneerd en kan hij zowel een frontend als backend element bevatten.
+
+# Research Dating Apps
+Je dating app onderzoek ziet er netjes en verzorgd uit. Je hebt een goede bronnenvermelding bijgevoegd en het is fijn dat je voor elke onderzochte site / app een pro / con sectie hebt toegevoegd.
+
+# Designs
+De style guide op je wiki bevat alleen tekst. Dit maakt het zeer lastig om een visuele impressie te krijgen van de styling die je voor je dating site voor ogen hebt. Wat foto's of text gestyled in de fonts die je wilt gaan gebruiken zou ik dus wel ten zeerste aanraden. Verder ontbreken er ook schetsen en / of wireframes van je feature. Ook dit maakt het lastig om een indruk te krijgen van hoe je je het verbeelden van je job story voor je ziet. Daarnaast zijn wat schetsen en wireframes voor jezelf wel handig om te maken om zo op een snelle en flexibele manier je feature te kunnen visualiseren en te bedenken welke schermen en states er nodig zijn om je feature te kunnen realiseren in HTML en CSS.
+
+# (Statische) site
+Er is helaas nog geen site beschikbaar op GitHub Pages of via een ander medium. Dit is nu nog niet een vereiste, maar het is voor de individuele beoordeling wel een vereiste. Ik zou je dus aanraden om dit alsnog te doen. Ik heb voor nu je repository gedownload en lokaal naar je statische site gekeken. De gekozen styling heeft een beetje een gedateerde feel. Het contrast tussen puur zwart en wit is nogal extreem en niet heel erg uitnodigend. Veel dating sites gebruiken over het algemeen wat zachtere kleuren en vormen. Ook op responsive gebied is er nog wel wat te verbeteren. Opzich schaalt alles wel mee wanneer je je scherm groter of kleiner maakt, maar dit gebeurt op een vrij simpele manier (i.e. zonder het gebruik van media queries bijvoorbeeld).
+
+# Conclusie
+Er zijn nog wel wat dingetjes om aandacht aan te geven. Aan de positieve kant; je statische pagina sluit wat betreft het frontend gedeelte wel goed aan op je gekozen job story. Op een veilige en betrouwbare manier registreren heeft wel implicaties voor hoe je je gesubmitte data afhandeld in de backend, dus het is wel goed om ook daar alvast over na te denken (data nogmaals valideren op de server voordat je het in de database zet, een sterk wachtwoord eisen van de gebruiker, checken of een email uniek is binnen je database etc.).
