@@ -13,6 +13,6 @@ Welcome to the datingapp-feature wiki!
 * [Onderzoek webdevelopment](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Onderzoek-webdevelopment)
 
 # Feedback
-* [Feedback week3](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Feedback-week-3---by-michaeldzjap)
+* [Feedback week3 - Project Tech](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Feedback-week-3---by-michaeldzjap)
 
 
