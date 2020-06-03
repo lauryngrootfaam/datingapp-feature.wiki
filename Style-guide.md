@@ -5,21 +5,16 @@ Mijn algemene style guide:
 ## Kleurenpalette
 
 Ik heb gekozen om voor de website en mijn feature zachte rode, witte en roze kleuren te gebruiken.
-
-![kleurenpalet](https://github.com/lauryngrootfaam/datingapp-feature/blob/master/afbeeldingen-project/kleurpalet-dalove.png)
-
 Ik heb specifiek gekozen voor deze kleuren, omdat deze kleuren volgens de kleurenpsychologie(Steven Gans, 2019) staan voor:
 - Liefde, excitement, romantisch, aardig zijn.
 
 Daarnaast heb ik ervoor gekozen om een donkere(zwarte kleur) te gebruiken als achtergrond kleur, zodat de andere kleuren opvallen en er goed uitkomen. 
 
 ## Logo
-(foto van logo)
-![logo](https://github.com/lauryngrootfaam/datingapp-feature/blob/master/afbeeldingen-project/dalove.png)
 Mijn logo is een hartje voor de voor de hand liggende reden dat het over liefde gaat. Het logo heeft de kleuren van de huisstijl rood, roze en wit. De randjes zijn niet helemaal strak, ik heb dit expres gedaan, zodat het een speels gevoel geeft. Dit logo is gebaseerd op het Commes des Garçon logo.
 
 ## Fonts
-(Foto van tekst met Font)
+![fonts](https://github.com/lauryngrootfaam/datingapp-feature/blob/master/afbeeldingen-project/Middel%201planning1.png)
 Ik gebruik twee soorten lettertype namelijk de "Bebas Neue Regular' en het lettertype "Acumin Variable Concept".
 
 ## Iconen
