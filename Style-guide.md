@@ -1,7 +1,8 @@
 Hier wordt de stijl van mijn datingapplicatie getoond en onderbouwd.
 
 ## Kleurenpalette
-(foto van kleuren palette)
+
+![kleurenpalet](https://github.com/lauryngrootfaam/datingapp-feature/blob/master/afbeeldingen-project/kleurpalet-dalove.png)
 Ik heb gekozen om voor de website en mijn feature zachte rode, witte en roze kleuren te gebruiken.
 Ik heb specifiek gekozen voor deze kleuren, omdat deze kleuren volgens de kleurenpsychologie(Steven Gans, 2019) staan voor:
 - Liefde, excitement, romantisch, aardig zijn.
