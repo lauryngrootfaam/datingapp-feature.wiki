@@ -1,5 +1,7 @@
-Hier wordt de stijl van mijn datingapplicatie getoond en onderbouwd.
-Mijn algemene style guide:
+_Hier wordt de stijl van mijn datingapplicatie getoond en onderbouwd._
+
+Een overzicht van mijn algemene style guide:
+
 ![styleguide](https://github.com/lauryngrootfaam/datingapp-feature/blob/master/afbeeldingen-project/styleguide.jpg)
 
 ## Kleurenpalette
