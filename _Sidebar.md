@@ -1,5 +1,7 @@
 Welcome to the datingapp-feature wiki!
 
+[Hoofdpagina Wiki](https://github.com/lauryngrootfaam/datingapp-feature/wiki)
+
 # Frontend
 * [Progressive Enhancement](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Progressive-enhancement)
 
