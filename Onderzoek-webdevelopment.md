@@ -49,7 +49,6 @@ Ik heb er uiteindelijk voor gekozen om met Visual Studio Code aan de slag te gaa
 * Zen-modus
 * Snel
 
-
 **Nadelen**
 * De autocomplete en code check is niet zo krachtig
 * Langzame opstarttijd
