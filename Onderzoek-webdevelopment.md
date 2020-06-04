@@ -1,7 +1,7 @@
 comming soon
 
 # Text Editors (+ hun extensie)
-### brackets
+### Brackets
 ### Atom
 ### Sublime
 ### VSCode
