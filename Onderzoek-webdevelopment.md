@@ -70,21 +70,21 @@ Visual Studion Intellisense is een extencie die met behulp van AI (Artificial In
 De extencie Rainbow Brackets geeft de brackets allemaal verschillende kleuren. Dit zorgt er voor dat de code overzichtelijker wordt en minder foutgevoelig. Je vind zo sneller bijvoorbeeld als je ergens een bracket te veel hebt. 
 
 
-# Linters
+# Linter
 _Linter is a tool that analyzes source code to flag programming errors, bugs, stylistic errors, and suspicious constructs (Stephen C. Johnson in 1978)_.
 
-### 1. ESLint
-- zorgt voor bepaalde regels en waarden waardoor de kwaliteit van je JavaScript code op een hoog niveau is, doordat je consistent omgaat met je code
+### ESLint
 
-### 2. prettier /editorconfig
+ESlint zorgt er voor dat bepaalde regels worden gehanteerd, waardoor de kwaliteit van je JavaScript code verbeterd wordt (doordat je consistent omgaat met je code). Ik heb ESLint zo ingesteld dat het ook mijn bugs en errors verbeterd. Ik weet dat ik hiermee moet uitkijken, maar ik vind het gewoon fijn werken. Ik heb ervoor gekozen om een populaire style guide aan te houden, namelijk de "standard style guide" (Standard: https://github.com/standard/standard), omdat ik er nog niet mee gewerkt heb leek dit mij het beste.
+
+ESlint is in teamverband erg handig, omdat je dan allemaal aan dezelfde regels kan houden. Echter werkt het ook alleen ook goed.
 
 
 # Template engines
 
-### EJS
-
 ### Handlebars
-
+### Mustache
+### EJS
 
 # Packages
 
