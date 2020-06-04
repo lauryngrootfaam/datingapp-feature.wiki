@@ -10,6 +10,7 @@ Welcome to the datingapp-feature wiki!
 * [Style guide](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Style-guide)
 * [Jobstory](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Jobstory)
 * [Wireframes en wireflow](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Wireframes-en-Wireflow)
+* [Requirementlist](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Requirementlist)
 * [Onderzoek webdevelopment](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Onderzoek-webdevelopment)
 
 # Feedback
