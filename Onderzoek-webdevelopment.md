@@ -71,7 +71,7 @@ De extencie Rainbow Brackets geeft de brackets allemaal verschillende kleuren. D
 
 
 # Linters
-Linter is a tool that analyzes source code to flag programming errors, bugs, stylistic errors, and suspicious constructs (Stephen C. Johnson in 1978)
+_Linter is a tool that analyzes source code to flag programming errors, bugs, stylistic errors, and suspicious constructs (Stephen C. Johnson in 1978)_.
 
 ### 1. ESLint
 - zorgt voor bepaalde regels en waarden waardoor de kwaliteit van je JavaScript code op een hoog niveau is, doordat je consistent omgaat met je code
@@ -84,6 +84,9 @@ Linter is a tool that analyzes source code to flag programming errors, bugs, sty
 ### EJS
 
 ### Handlebars
+
+
+# Packages
 
 
 
