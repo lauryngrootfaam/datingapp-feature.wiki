@@ -95,8 +95,13 @@ Om dynamische stukjes code in je statische websites te gebruiken, kan je gebruik
 - Ik vind de implementatie niet zo prettig lezen, wordt onoverzichtelijk
 - Ik vind de manier van partials bij Handlebarsjs nogal onduidelijk.
 
+Voorbeeld van hoe Handlebars code eruit zou gaan zien:
+`<p>{{username}} {{firstname}}</p>
+`
+
 ### Mustache
 ![](https://i.ytimg.com/vi/tbxIopDN_4g/hqdefault.jpg)
+
 **Voordelen**
 - Makkelijk gebruik maken van partials
 - Kan zelfs samenwerken met Mustache templates
