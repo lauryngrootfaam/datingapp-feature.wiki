@@ -56,9 +56,11 @@ Ik heb er uiteindelijk voor gekozen om met Visual Studio Code aan de slag te gaa
 # VS Code Extensies
 
 
+
 # Bronnen
 * Wikipedia contributors. (2020, 15 mei). Text editor - Wikipedia. Geraadpleegd op 20 mei 2020, van https://en.wikipedia.org/wiki/Text_editor
 * A Collection of the Best Text Editors in 2018. (z.d.). Geraadpleegd op 15 mei 2020, van https://www.keycdn.com/blog/best-text-editors
 * Brackets Review. (z.d.). Geraadpleegd op 15 mei 2020, van https://www.slant.co/options/52/~brackets-review
 * Sublime Text Reviews & Ratings 2020. (z.d.). Geraadpleegd op 23 juni 2020, van https://www.trustradius.com/products/sublime-text/reviews
 * Visual Studio Code Review. (z.d.). Geraadpleegd op 4 mei 2020, van https://www.slant.co/options/5982/~visual-studio-code-review
+* Biswas, S. (2019, 23 oktober). Top 10 VS Code Extensions for Software Developers. Geraadpleegd op 2 mei 2020, van https://levelup.gitconnected.com/top-10-vs-code-extensions-for-software-developers-9c3a807c6656
