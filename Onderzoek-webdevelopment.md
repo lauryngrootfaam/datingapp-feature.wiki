@@ -40,7 +40,7 @@ Sublime is een tekst editor die je gratis kan downloaden, maar niet gratis is al
 * Kan een bepaald deel van de tekst niet markeren.
 
 ### VSCode
-Ik heb er uiteindelijk voor gekozen om met Visual Studio Code aan de slag te gaan, omdat dit voor mij idee de compleetste tekst editor is. VScode heeft veel weg van Atom, maar is sneller en heeft betere plugins. Daarnaast werken ook veel van mijn vrienden uit de klas met VScode, waardoor het voor mij een prettig idee is om hiermee te gaan werken.
+Ik heb er uiteindelijk voor gekozen om met Visual Studio Code aan de slag te gaan, omdat dit voor mij idee de compleetste tekst editor is. VScode heeft veel weg van Atom, maar is sneller en heeft betere plugins en is uitgebreider. VS code heeft ook meer thema's. Daarnaast werken ook veel van mijn vrienden uit de klas met VScode, waardoor het voor mij een prettig idee is om hiermee te gaan werken.
 
 **Voordelen**
 * Ingebouwde Git-opdrachten
