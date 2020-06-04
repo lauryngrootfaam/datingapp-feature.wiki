@@ -70,9 +70,12 @@ Visual Studion Intellisense is een extencie die met behulp van AI (Artificial In
 De extencie Rainbow Brackets geeft de brackets allemaal verschillende kleuren. Dit zorgt er voor dat de code overzichtelijker wordt en minder foutgevoelig. Je vind zo sneller bijvoorbeeld als je ergens een bracket te veel hebt. 
 
 
-# VS Code Linters
+# Linters
+Linter is a tool that analyzes source code to flag programming errors, bugs, stylistic errors, and suspicious constructs (Stephen C. Johnson in 1978)
 
-### 1. EsLint
+### 1. ESLint
+- zorgt voor bepaalde regels en waarden waardoor de kwaliteit van je JavaScript code op een hoog niveau is, doordat je consistent omgaat met je code
+
 ### 2. prettier /editorconfig
 
 
@@ -93,3 +96,4 @@ De extencie Rainbow Brackets geeft de brackets allemaal verschillende kleuren. D
 * Visual Studio Code Review. (z.d.). Geraadpleegd op 4 mei 2020, van https://www.slant.co/options/5982/~visual-studio-code-review
 * Biswas, S. (2019, 23 oktober). Top 10 VS Code Extensions for Software Developers. Geraadpleegd op 2 mei 2020, van https://levelup.gitconnected.com/top-10-vs-code-extensions-for-software-developers-9c3a807c6656
 * Manorisms. (2018). VSCode Extensions - Git Lens [Videobestand]. YouTube. Geraadpleegd van https://www.youtube.com/watch?v=RU-_0cgyGyI
+* What is a linter and why your team should use it? (2020, 6 april). Geraadpleegd op 22 mei 2020, van https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it
