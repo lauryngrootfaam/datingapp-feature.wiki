@@ -2,6 +2,8 @@ _Hier komt al mijn onderzoek binnen project Tech en mijn onderbouwde keuzes._
 # Inhoud
 1. Text Editors
 2. VS Code Extensies
+3. Template Engines
+4. Packages
 
 
 # Text Editors
@@ -110,6 +112,9 @@ Voorbeeld van hoe Handlebars code eruit zou gaan zien:
 
 **Nadelen**
 - Ik heb niet echt nadelen kunnen vinden.
+
+Dit is een voorbeeld van hoe ejs gebruikt wordt:
+`<h1>Welkom, <%= data[0].firstname %> !</h1>`
 
 Ik heb uiteindelijk gekozen om met EJS te werken, omdat deze template engine specifiek gericht is op JavaScript. Daarnaast werd EJS als voorbeeld gegeven in de backend les. En vind ik de manier van JavaScript code implementeren fijner lezen dan de andere twee template engines.
 
