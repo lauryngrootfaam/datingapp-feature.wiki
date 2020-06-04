@@ -1,9 +1,10 @@
 comming soon
 
-# Text Editors
-
-*  brackets, sumblime, Atom, Sublime and VSCode + hun extensie
-
+# Text Editors (+ hun extensie)
+### brackets
+### Atom
+### Sublime
+### VSCode
 
 
 * code standaarden
