@@ -76,6 +76,13 @@ De extencie Rainbow Brackets geeft de brackets allemaal verschillende kleuren. D
 ### 2. prettier /editorconfig
 
 
+# Template engines
+
+### EJS
+
+### Handlebars
+
+
 
 
 # Bronnen
