@@ -13,18 +13,51 @@ Ik gebruikte voorheen altijd Brackets, omdat dit een simpele interface had en he
 * Het is een “licht” programma, dus het neemt niet veel van je werkgeheugen in beslag
 
 **Nadelen**
-* Het is nog best wel beperkt op een aantal vlakken (plugins)
+* Het is nog best wel beperkt op een aantal vlakken (plug-ins)
 
 ### Atom
+Atom is een text editor waar ik veel over gehoord heb, omdat veel bedrijven met deze text editor werken. Het is een open source text editor die gebruikt kan worden op Mac, Windows en Linux. Het is een text editor die je helemaal kan customizen naar eigen smaak. Er zijn veel thema’s en plug-ins beschikbaar en je kunt zelfs je eigen plug-ins installeren.
 
-**pluspunten**
-**minpunten**
+**Voordelen**
+* Git integration
+* Plugin ecosystem
+
+**Nadelen**
+* Veel plugins hadden standaard geïmplementeerd kunnen worden in Atom
+* Veel plugindevelopers hebben hun plugins naar VSCode verplaatst en hebben geen updates geleverd meer bij Atom. 
+
 ### Sublime
-### VSCode
+Sublime is een tekst editor die je gratis kan downloaden, maar niet gratis is als je het langer wilt gebruiken. Het is wel een “lichte” texteditor, net als Brackets, waardoor het snel werkt en minder werkgeheugen in beslag neemt.
 
+**Voordelen**
+* Het is een “licht” programma, dus het neemt niet veel van je werkgeheugen in beslag
+* Kan gemakkelijk met meerdere projecten werken zonder verwarring.
+* Betere zoek-vervang functie dan andere text editors
+
+**Nadelen**
+* Kost geld
+* Minder en ingewikkelde plug-ins.
+* Kan een bepaald deel van de tekst niet markeren.
+
+### VSCode
+Ik heb er uiteindelijk voor gekozen om met Visual Studio Code aan de slag te gaan, omdat dit voor mij idee de compleetste tekst editor is. VScode heeft veel weg van Atom, maar is sneller en heeft betere plugins. Daarnaast werken ook veel van mijn vrienden uit de klas met VScode, waardoor het voor mij een prettig idee is om hiermee te gaan werken.
+
+**Voordelen**
+* Ingebouwde Git-opdrachten
+* Gratis
+* Direct debuggen vanuit de editor
+* Zen-modus
+* Snel
+
+
+**Nadelen**
+* De autocomplete en code check is niet zo krachtig
+* Langzame opstarttijd
 
 
 # Bronnen
 * Wikipedia contributors. (2020, 15 mei). Text editor - Wikipedia. Geraadpleegd op 20 mei 2020, van https://en.wikipedia.org/wiki/Text_editor
 * A Collection of the Best Text Editors in 2018. (z.d.). Geraadpleegd op 15 mei 2020, van https://www.keycdn.com/blog/best-text-editors
-* 
+* Brackets Review. (z.d.). Geraadpleegd op 15 mei 2020, van https://www.slant.co/options/52/~brackets-review
+* Sublime Text Reviews & Ratings 2020. (z.d.). Geraadpleegd op 23 juni 2020, van https://www.trustradius.com/products/sublime-text/reviews
+* Visual Studio Code Review. (z.d.). Geraadpleegd op 4 mei 2020, van https://www.slant.co/options/5982/~visual-studio-code-review
