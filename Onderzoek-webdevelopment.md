@@ -87,7 +87,7 @@ Om dynamische stukjes code in je statische websites te gebruiken, kan je gebruik
 ![logo handlebars](https://www.logolynx.com/images/logolynx/0b/0b30a079b5175873a7af113e4e1573d4.jpeg)
 
 **Voordelen**
-- Makkelijk gebruik maken van partials
+- Je kan met partials werken
 - Kan zelfs samenwerken met Mustache templates
 - Goede PATH- support
 
@@ -99,21 +99,18 @@ Voorbeeld van hoe Handlebars code eruit zou gaan zien:
 `<p>{{username}} {{firstname}}</p>
 `
 
-### Mustache
-![](https://i.ytimg.com/vi/tbxIopDN_4g/hqdefault.jpg)
-
+### EJS
+![](https://www.oscarlijo.com/blog/wp-content/uploads/2017/10/ejs.png)
 **Voordelen**
 - Makkelijk gebruik maken van partials
-- Kan zelfs samenwerken met Mustache templates
-- Goede PATH- support
+- Alleen JavaScript
+- Makkelijk te debuggen
+- Clean Syntax (ik vind het prettig lezen)
+- Partials lijken makkelijk te includen in pagina's
 
 **Nadelen**
-- Ik vind de implementatie niet zo prettig lezen, wordt onoverzichtelijk
-- Ik vind de manier van partials bij Handlebarsjs nogal onduidelijk.
+- Ik heb niet echt nadelen kunnen vinden.
 
-
-
-### EJS
 Ik heb uiteindelijk gekozen om met EJS te werken, omdat deze template engine specifiek gericht is op JavaScript. Daarnaast werd EJS als voorbeeld gegeven in de backend les. En vind ik de manier van JavaScript code implementeren fijner lezen dan de andere twee template engines.
 
 # Packages
