@@ -58,6 +58,11 @@ Ik heb er uiteindelijk voor gekozen om met Visual Studio Code aan de slag te gaa
 * Langzame opstarttijd
 
 # VS Code Extensies
+### 1. GitLens
+### 2. EsLint
+### 3. prettier /editorconfig
+### 4. Visual Studio Intellisense
+### 5. Rainbow Brackets
 
 
 
