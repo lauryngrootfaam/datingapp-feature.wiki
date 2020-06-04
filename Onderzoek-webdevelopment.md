@@ -58,11 +58,22 @@ Ik heb er uiteindelijk voor gekozen om met Visual Studio Code aan de slag te gaa
 * Langzame opstarttijd
 
 # VS Code Extensies
+
 ### 1. GitLens
-### 2. EsLint
-### 3. prettier /editorconfig
-### 4. Visual Studio Intellisense
-### 5. Rainbow Brackets
+
+GitLens is een extensie die je veranderingen in je document laat zien. Zo kan je zien wat er veranderd is en door wie iets veranderd. Je kan dus bij elke line aan code de metadata zien en welke verschillende commits er gemaakt zijn. Daarnaast zie je een overzicht van iedereen die aan dit project mee werkt en wanneer hij voor het laatst is geüpdatet. Dit kan super handig zijn voor als je in een team aan één project werkt. Dit is dan ook de reden dat ik deze extensie zeker geïnstalleerd heb in mijn project.
+
+### 2. Visual Studio Intellisense
+
+
+### 3. Rainbow Brackets
+
+
+# VS Code Linters
+
+### 1. EsLint
+### 2. prettier /editorconfig
+
 
 
 
@@ -73,3 +84,4 @@ Ik heb er uiteindelijk voor gekozen om met Visual Studio Code aan de slag te gaa
 * Sublime Text Reviews & Ratings 2020. (z.d.). Geraadpleegd op 23 juni 2020, van https://www.trustradius.com/products/sublime-text/reviews
 * Visual Studio Code Review. (z.d.). Geraadpleegd op 4 mei 2020, van https://www.slant.co/options/5982/~visual-studio-code-review
 * Biswas, S. (2019, 23 oktober). Top 10 VS Code Extensions for Software Developers. Geraadpleegd op 2 mei 2020, van https://levelup.gitconnected.com/top-10-vs-code-extensions-for-software-developers-9c3a807c6656
+* Manorisms. (2018). VSCode Extensions - Git Lens [Videobestand]. YouTube. Geraadpleegd van https://www.youtube.com/watch?v=RU-_0cgyGyI
