@@ -84,13 +84,32 @@ ESlint is in teamverband erg handig, omdat je dan allemaal aan dezelfde regels k
 Om dynamische stukjes code in je statische websites te gebruiken, kan je gebruik maken van template engines met express. Je kan zo JavaScript code gebruiken in je HTML files.
 
 ### Handlebars
+![logo handlebars](https://www.logolynx.com/images/logolynx/0b/0b30a079b5175873a7af113e4e1573d4.jpeg)
 
+**Voordelen**
+- Makkelijk gebruik maken van partials
+- Kan zelfs samenwerken met Mustache templates
+- Goede PATH- support
+
+**Nadelen**
+- Ik vind de implementatie niet zo prettig lezen, wordt onoverzichtelijk
+- Ik vind de manier van partials bij Handlebarsjs nogal onduidelijk.
 
 ### Mustache
+![](https://i.ytimg.com/vi/tbxIopDN_4g/hqdefault.jpg)
+**Voordelen**
+- Makkelijk gebruik maken van partials
+- Kan zelfs samenwerken met Mustache templates
+- Goede PATH- support
+
+**Nadelen**
+- Ik vind de implementatie niet zo prettig lezen, wordt onoverzichtelijk
+- Ik vind de manier van partials bij Handlebarsjs nogal onduidelijk.
+
 
 
 ### EJS
-Ik heb uiteindelijk gekozen om met EJS te werken, omdat ...
+Ik heb uiteindelijk gekozen om met EJS te werken, omdat deze template engine specifiek gericht is op JavaScript. Daarnaast werd EJS als voorbeeld gegeven in de backend les. En vind ik de manier van JavaScript code implementeren fijner lezen dan de andere twee template engines.
 
 # Packages
 
@@ -106,3 +125,8 @@ Ik heb uiteindelijk gekozen om met EJS te werken, omdat ...
 * Biswas, S. (2019, 23 oktober). Top 10 VS Code Extensions for Software Developers. Geraadpleegd op 2 mei 2020, van https://levelup.gitconnected.com/top-10-vs-code-extensions-for-software-developers-9c3a807c6656
 * Manorisms. (2018). VSCode Extensions - Git Lens [Videobestand]. YouTube. Geraadpleegd van https://www.youtube.com/watch?v=RU-_0cgyGyI
 * What is a linter and why your team should use it? (2020, 6 april). Geraadpleegd op 22 mei 2020, van https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it
+* Staff, C. B. (2013, 12 september). The top 5 JavaScript templating engines. Geraadpleegd van https://www.creativebloq.com/web-design/templating-engines-9134396
+* Using template engines with Express. (z.d.). Geraadpleegd op 1 juni 2020, van https://expressjs.com/en/guide/using-template-engines.html
+* Handlebars Review. (z.d.). Geraadpleegd op 1 mei 2020, van https://www.slant.co/options/181/~handlebars-js-review
+* Handlebars logo. (z.d.). [Logo]. Geraadpleegd van https://www.logolynx.com/images/logolynx/0b/0b30a079b5175873a7af113e4e1573d4.jpeg
+
