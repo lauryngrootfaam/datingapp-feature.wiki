@@ -1,4 +1,5 @@
 Welcome to the datingapp-feature wiki!
+Mijn static website : https://lauryngrootfaam.github.io/datingapp-feature/static/
 
 # Frontend
 * [Progressive Enhancement](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Progressive-enhancement)
