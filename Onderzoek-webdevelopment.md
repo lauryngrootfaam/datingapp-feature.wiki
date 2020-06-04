@@ -64,9 +64,10 @@ Ik heb er uiteindelijk voor gekozen om met Visual Studio Code aan de slag te gaa
 GitLens is een extensie die je veranderingen in je document laat zien. Zo kan je zien wat er veranderd is en door wie iets veranderd. Je kan dus bij elke line aan code de metadata zien en welke verschillende commits er gemaakt zijn. Daarnaast zie je een overzicht van iedereen die aan dit project mee werkt en wanneer hij voor het laatst is geüpdatet. Dit kan super handig zijn voor als je in een team aan één project werkt. Dit is dan ook de reden dat ik deze extensie zeker geïnstalleerd heb in mijn project.
 
 ### 2. Visual Studio Intellisense
-
+Visual Studion Intellisense is een extencie die met behulp van AI (Artificial Intelligence) je helpt bij het schrijven van JavaScript (en Python, TypeScript en Java). Bij AI denkt de computer zelf na over wat voor code mogelijk zou kunnen zijn, zo wordt je geholpen bij het coderen. Ik vind het fijn om aan te hebben staan, om soms andere alternatieven te zien van hoe code geschreven kan worden.
 
 ### 3. Rainbow Brackets
+De extencie Rainbow Brackets geeft de brackets allemaal verschillende kleuren. Dit zorgt er voor dat de code overzichtelijker wordt en minder foutgevoelig. Je vind zo sneller bijvoorbeeld als je ergens een bracket te veel hebt. 
 
 
 # VS Code Linters
