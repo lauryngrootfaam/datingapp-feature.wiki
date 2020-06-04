@@ -81,10 +81,16 @@ ESlint is in teamverband erg handig, omdat je dan allemaal aan dezelfde regels k
 
 
 # Template engines
+Om dynamische stukjes code in je statische websites te gebruiken, kan je gebruik maken van template engines met express. Je kan zo JavaScript code gebruiken in je HTML files.
 
 ### Handlebars
+
+
 ### Mustache
+
+
 ### EJS
+Ik heb uiteindelijk gekozen om met EJS te werken, omdat ...
 
 # Packages
 
