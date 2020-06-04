@@ -137,4 +137,6 @@ Ik heb uiteindelijk gekozen om met EJS te werken, omdat deze template engine spe
 * Handlebars Review. (z.d.). Geraadpleegd op 1 mei 2020, van https://www.slant.co/options/181/~handlebars-js-review
 * Handlebars logo. (z.d.). [Logo]. Geraadpleegd van https://www.logolynx.com/images/logolynx/0b/0b30a079b5175873a7af113e4e1573d4.jpeg
 * handlebars. (z.d.). Handlebars. Geraadpleegd op 4 juni 2020, van https://handlebarsjs.com/
+* (Z.d.). [EJS logo]. Geraadpleegd van https://www.oscarlijo.com/blog/wp-content/uploads/2017/10/ejs.png
+* EJS Review. (z.d.). Geraadpleegd op 17 mei 2020, van https://www.slant.co/options/184/~ejs-review
 
