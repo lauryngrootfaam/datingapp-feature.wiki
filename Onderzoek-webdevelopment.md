@@ -1,6 +1,6 @@
-comming soon
+_Hier komt al mijn onderzoek binnen project Tech en mijn onderbouwde keuzes._
 
-# Text Editors (+ hun extensie)
+# Text Editors
 Een text editor is een computerprogramma die tekst bewerkt. Ik gebruik het voor HTML, CSS en JavaScript.
 
 ### Brackets
@@ -52,6 +52,8 @@ Ik heb er uiteindelijk voor gekozen om met Visual Studio Code aan de slag te gaa
 **Nadelen**
 * De autocomplete en code check is niet zo krachtig
 * Langzame opstarttijd
+
+# VS Code Extensies
 
 
 # Bronnen
