@@ -1,4 +1,8 @@
 _Hier komt al mijn onderzoek binnen project Tech en mijn onderbouwde keuzes._
+# Inhoud
+1. Text Editors
+2. VS Code Extensies
+
 
 # Text Editors
 Een text editor is een computerprogramma die tekst bewerkt. Ik gebruik het voor HTML, CSS en JavaScript.
