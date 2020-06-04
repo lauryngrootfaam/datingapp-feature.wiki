@@ -118,9 +118,19 @@ Dit is een voorbeeld van hoe ejs gebruikt wordt:
 
 Ik heb uiteindelijk gekozen om met EJS te werken, omdat deze template engine specifiek gericht is op JavaScript. Daarnaast werd EJS als voorbeeld gegeven in de backend les. En vind ik de manier van JavaScript code implementeren fijner lezen dan de andere twee template engines.
 
-# Packages
+# NPM Packages
+**dependencies**
+- body-parser
+- ejs
+- express
+- mongodb
+- pug
+- slug
 
+**devDependencies**
 
+- nodemon
+- ESlint
 
 
 # Bronnen
@@ -138,5 +148,7 @@ Ik heb uiteindelijk gekozen om met EJS te werken, omdat deze template engine spe
 * Handlebars logo. (z.d.). [Logo]. Geraadpleegd van https://www.logolynx.com/images/logolynx/0b/0b30a079b5175873a7af113e4e1573d4.jpeg
 * handlebars. (z.d.). Handlebars. Geraadpleegd op 4 juni 2020, van https://handlebarsjs.com/
 * (Z.d.). [EJS logo]. Geraadpleegd van https://www.oscarlijo.com/blog/wp-content/uploads/2017/10/ejs.png
-* EJS Review. (z.d.). Geraadpleegd op 17 mei 2020, van https://www.slant.co/options/184/~ejs-review
+* EJS Review. (z.d.). Geraadpleegd op 17 mei 2020, van https://www.slant.co/options/184/~ejs-review\EJS website. (z.d.). 
+* Geraadpleegd van https://ejs.co
+
 
