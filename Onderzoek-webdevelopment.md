@@ -1,7 +1,13 @@
 comming soon
 
-# Week 1
+# Text Editors
+
+*  brackets, sumblime, Atom, Sublime and VSCode + hun extensie
+
+
+
 * code standaarden
+node+ npm
 * code style (linter)
 * editors en extensies
 * template engines
