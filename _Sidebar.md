@@ -1,9 +1,13 @@
 Welcome to the datingapp-feature wiki!
-
-[Hoofdpagina Wiki](https://github.com/lauryngrootfaam/datingapp-feature/wiki)
+Mijn static website : https://lauryngrootfaam.github.io/datingapp-feature/static/
 
 # Frontend
+_A1_
 * [Progressive Enhancement](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Progressive-enhancement)
+* [Scope](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Scope)
+* [Context](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Context)
+* [Closure](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Closure)
+
 
 # Backend
 
@@ -12,6 +16,7 @@ Welcome to the datingapp-feature wiki!
 * [Style guide](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Style-guide)
 * [Jobstory](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Jobstory)
 * [Wireframes en wireflow](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Wireframes-en-Wireflow)
+* [Requirementlist](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Requirementlist)
 * [Onderzoek webdevelopment](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Onderzoek-webdevelopment)
 
 # Feedback
