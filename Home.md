@@ -2,7 +2,12 @@ Welcome to the datingapp-feature wiki!
 Mijn static website : https://lauryngrootfaam.github.io/datingapp-feature/static/
 
 # Frontend
+_A1_
 * [Progressive Enhancement](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Progressive-enhancement)
+* [Scope](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Scope)
+* [Context](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Context)
+* [Closure](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Closure)
+
 
 # Backend
 
