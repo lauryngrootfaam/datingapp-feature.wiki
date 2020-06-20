@@ -43,4 +43,5 @@ Hier onder een paar voorbeelden, waarbij het handig is om PE toe te passen:
 
 _Images sources:_
 * PE. (z.d.). [illustratie]. Geraadpleegd van https://blog.teamtreehouse.com/progressive-enhancement-past-present-future
-* 
+* Progressive Enhancement. (z.d.). [illustratie]. Geraadpleegd van https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
+* Progressive-enhancement. (z.d.). [illustratie]. Geraadpleegd van https://www.webfx.com/blog/web-design/progressive-enhancement/
