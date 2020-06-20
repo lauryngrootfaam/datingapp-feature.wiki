@@ -1,3 +1,6 @@
-Progressive enhancement
+# Progressive enhancement
+## Desk research
 
-comming soon
+## In mijn eigen woorden
+
+## Bronnen
