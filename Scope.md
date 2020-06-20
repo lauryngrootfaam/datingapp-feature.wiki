@@ -1,1 +1,12 @@
-comming soon
+# Scope
+_Scope is een belangrijk concept dat de toegankelijkheid van variabelen, functies en objecten bepaalt. (Senaratne, 2020)_
+##  Desk research
+Er zijn twee verschillende soorten scopes, namelijk de **local scope** en de **global scope**.
+
+### Local scope
+Variabelen die alleen op een specifieke plek gebruikt kunnen worden in de code behoren bij de local scope. Deze variabelen worden lokale variabelen genoemd. In JavaScript zijn er twee verschillende local scopes, namelijk de block scope en de function scope
+
+####
+### Global scope
+## Bronnen
+* Senaratne, R. (2020, 18 mei). Everything You Need to Know About JavaScript Scope - Frontend Weekly. Geraadpleegd van https://medium.com/front-end-weekly/get-familiar-with-javascript-scope-c62f76348b82
