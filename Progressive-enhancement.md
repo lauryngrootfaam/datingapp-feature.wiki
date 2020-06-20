@@ -1,7 +1,7 @@
 # Progressive enhancement (PE)
 _In zijn eenvoudigste concept is progressieve verbetering de scheiding van HTML, CSS en JavaScript. (Craig, 2018)_
 ## Desk research
-Het gaat er bij progressive enchanchement om dat de kern van de inhoud van de website voor zoveel mogelijk mensen beschikbaar is. Het is een strategie waarbij geleidelijk steeds meer functionaliteiten beschikbaar worden, naarmate de browser en/of de internetverbinding van de desbetreffende gebruiker beter wordt. Het voordeel van het toepassen van progressive enhancement is dat iedereen met internetverbinding, met elke browser toegang heeft tot de basisinhoud van de website.
+Het gaat er bij progressive enchanchement om dat de kern van de inhoud van de website voor zoveel mogelijk mensen beschikbaar is. Het is een strategie (die in 2003 bedacht is), waarbij geleidelijk steeds meer functionaliteiten beschikbaar worden, naarmate de browser en/of de internetverbinding van de desbetreffende gebruiker beter wordt. Het voordeel van het toepassen van progressive enhancement is dat iedereen met internetverbinding, met elke browser toegang heeft tot de basisinhoud van de website.
 
 De PE-strategie bestaat uit de volgende kernprincipes (Freecodecamp, 2018):
 
