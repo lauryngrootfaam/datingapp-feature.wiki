@@ -8,7 +8,7 @@ Er zijn twee verschillende soorten scopes, namelijk de **local scope** en de **g
 Variabelen die alleen op een specifieke plek gebruikt kunnen worden in de code behoren bij de local scope. Deze variabelen worden lokale variabelen genoemd. In JavaScript zijn er twee verschillende local scopes, namelijk de **block** scope en de **function** scope
 
 #### Block Scope
-Block scopes zijn (dus locale scopes) code blokken met conditions, loops of eigenlijk alle code blokken waar je curly barckets ziet {}. In block scopes kan je `let` en `const` gebruiken.
+Block scopes zijn (dus locale scopes) code blokken met conditions, loops of code blokken waar je curly barckets ziet {}. In block scopes kan je `let` en `const` gebruiken.
 
 **voorbeeld block scope**
 
@@ -24,7 +24,18 @@ Bij de eerste console.log wordt het bericht "Hallo Lauryn" wel geprint, omdat he
 De tweede console.log wordt niet geprint, omdat de console.log buiten de if-statement staat en dus niet meer local gedefinieerd staat.
 
 #### Function Scope
-bij functies scopes
+Bij functies scopes gaat het om variabelen die gedeclareerd worden. 
+`
+function call() {
+   var bericht= 'Make a call';
+   console.log(bericht);
+}
+call(); // 'Make a call'
+console.log(bericht); // Error: bericht is not defined
+
+`
+Als je de functie call() aanroept krijg je de console.log(bericht) terug met value "Make a call". Bij de tweede console.log(bericht) krijgen we geen value terug. Dit komt door dat de variabele _bericht_ die hij probeert op te halen niet bestaat buiten de functie call. De variabele bericht bestaat niet buiten de functie omdat de variabele binnen 
+
 
 ### Global scope
 ## Bronnen
