@@ -39,14 +39,14 @@ Als je de functie call() aanroept krijg je de console.log(bericht) terug met val
 ### Global scope
 Bij globale scopes worden variabelen globaal geconstateerd. Door dat ze globaal geconstateerd zijn, zijn ze toegankelijk voor alle lokale scope.
 
-`
-var bericht = 'Hello Lauryn';
-function readBericht() {
-   console.log(bericht);
-}
-readBericht(); // 'Hello Lauryn'
 
-`
+`var bericht = 'Hello Lauryn';`
+`function readBericht() {`
+   `console.log(bericht);`
+`}`
+`readBericht(); // 'Hello Lauryn'`
+
+
 Door dat de variabele _bericht_ wordt buiten een functie (en buiten de functie readBericht) gedeclareerd. Daarom kan je deze variabele lokaal in een functie gebruiken. Dit is ook waarom de functie readBericht de value van de variabele bericht terug geeft. Variabelen die binnen het globale scope worden gedeclareerd, worden Global Variables genoemd, deze variabelen zijn toegankelijk vanuit elk bereik.
 
 #### Lexical Scope
