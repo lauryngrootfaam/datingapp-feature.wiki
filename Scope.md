@@ -24,7 +24,8 @@ Bij de eerste console.log wordt het bericht "Hallo Lauryn" wel geprint, omdat he
 De tweede console.log wordt niet geprint, omdat de console.log buiten de if-statement staat en dus niet meer local gedefinieerd staat.
 
 #### Function Scope
-Bij functies scopes gaat het om variabelen die gedeclareerd worden. 
+Bij functies scopes gaat het om variabelen die gedeclareerd worden.
+**voorbeeld function scope** 
 ```
 function call() {
    var bericht= 'Make a call';
@@ -39,6 +40,7 @@ Als je de functie call() aanroept krijg je de console.log(bericht) terug met val
 ### Global scope
 Bij globale scopes worden variabelen globaal geconstateerd. Door dat ze globaal geconstateerd zijn, zijn ze toegankelijk voor alle lokale scope.
 
+**voorbeeld global scope**
 ```
 var bericht = 'Hello Lauryn';`
 `function readBericht() {`
@@ -53,7 +55,8 @@ Door dat de variabele _bericht_ wordt buiten een functie (en buiten de functie r
 #### Lexical Scope
 Bij een lexical scope gaat het om functie in functies. Bij dit geldt dat als de variabele wordt gedeclareerd in de buitenste functie (globaal), dan mag dezelfde variabele gebruikt worden in de inner functie (de functie binnen de buitenste functie). Andersom kunnen variabelen die gedeclareerd worden in de inner functie niet in de buitenste functie gebruikt aangeroepen worden (lokaal).
 
- f```
+**voorbeeld lexical scope**
+ ```
 function outerFunc() {`
    `var bericht = 'Hello lau';`
    
@@ -70,8 +73,6 @@ function outerFunc() {`
 2. Function parameters scope
 3. Declaring function inside code blocks
 4.  Variable scope in a try-catch block
-
-
 
 ## Bronnen
 * Senaratne, R. (2020, 18 mei). Everything You Need to Know About JavaScript Scope - Frontend Weekly. Geraadpleegd van https://medium.com/front-end-weekly/get-familiar-with-javascript-scope-c62f76348b82
