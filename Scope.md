@@ -34,10 +34,11 @@ call(); // 'Make a call'
 console.log(bericht); // Error: bericht is not defined
 
 `
-Als je de functie call() aanroept krijg je de console.log(bericht) terug met value "Make a call". Bij de tweede console.log(bericht) krijgen we geen value terug. Dit komt door dat de variabele _bericht_ die hij probeert op te halen niet bestaat buiten de functie call. De variabele bericht bestaat niet buiten de functie omdat de variabele binnen 
+Als je de functie call() aanroept krijg je de console.log(bericht) terug met value "Make a call". Bij de tweede console.log(bericht) krijgen we geen value terug. Dit komt door dat de variabele _bericht_ die hij probeert op te halen niet bestaat buiten de functie call. De variabele bericht bestaat niet buiten de functie, omdat de variabele binnen de functie (lokaal) wordt gedeclareerd.
 
 
 ### Global scope
+
 ## Bronnen
 * Senaratne, R. (2020, 18 mei). Everything You Need to Know About JavaScript Scope - Frontend Weekly. Geraadpleegd van https://medium.com/front-end-weekly/get-familiar-with-javascript-scope-c62f76348b82
 * [tabel](Tabel-scopes. (z.d.). [tabel]. Geraadpleegd van https://www.reddit.com/r/learnjavascript/comments/gd8x2z/var_vs_let_vs_const/)
