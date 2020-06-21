@@ -1,5 +1,5 @@
 # Context
-_Context is altijd de waarde van het `this` sleutelwoord, wat verwijst naar het object dat de "eigenaar" is van de momenteel uitgevoerde code of de functie waarnaar wordt gekeken. (Gupta, 2019)_
+_Context is altijd de waarde van het sleutelwoord_ `this` _, wat verwijst naar het object dat de "eigenaar" is van de momenteel uitgevoerde code of de functie waarnaar wordt gekeken. (Gupta, 2019)_
 
 ## Desk Research
 
