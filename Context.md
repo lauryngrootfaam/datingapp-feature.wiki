@@ -19,7 +19,11 @@ In het voorbeeld hierboven zie je dat er een object is aangemaakt met de naam `n
 _vbcode_
 
 ### Classes
+In JavaScript wordt er gebruik gemaakt van classes om meerdere exemplaren van objecten te maken die eigenschappen delen, ook al kunnen deze eigenschappen in waarde verschillen. (Engel, 2019)
 
+![vb code](https://github.com/lauryngrootfaam/datingapp-feature/blob/master/afbeeldingen-project/context3.png)
+
+Op bovenstaand voorbeeld zie je dat de methode `whereIsThis()` aangeroepen wordt, bij de variabele `ContextObj`. Het sleutelwoord `this` wordt verwijst in dit voorbeeld specifiek naar `ContextObj`.
 
 ## Bronnen
 * Gupta, D. (2019, 6 januari). Understanding Javascript ‘this’ keyword (Context). Geraadpleegd op 18 juni 2020, van https://towardsdatascience.com/javascript-context-this-keyword-9a78a19d5786
