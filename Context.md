@@ -2,17 +2,24 @@
 _Context is altijd de waarde van het sleutelwoord_ `this` _, wat verwijst naar het object dat de "eigenaar" is van de momenteel uitgevoerde code of de functie waarnaar wordt gekeken. (Gupta, 2019)_
 
 ## Desk Research
+### Globale space
 Als je het sleutelwoord `this` aanroept in een globale situatie zou je het gehele window object terug krijgen. 
 
 ![context](https://github.com/lauryngrootfaam/datingapp-feature/blob/master/afbeeldingen-project/context1.png)
 _vbcode_
 
+### Context in new object
 Als `this` in de context van een nieuw object wordt aangeroepen, dan gaat het over dat betreffende object en wordt dit dus ook gereturned. 
 
 
 ![context (THIS)](https://github.com/lauryngrootfaam/datingapp-feature/blob/master/afbeeldingen-project/context2.png)
 
 In het voorbeeld hierboven zie je dat er een object is aangemaakt met de naam `newContextObj`. Wanneer de methode `invokeThisInNewContext()` wordt aangeroepen returned hij het **hele** object `newContextObj`.
+
+_vbcode_
+
+### Classes
+
 
 ## Bronnen
 * Gupta, D. (2019, 6 januari). Understanding Javascript ‘this’ keyword (Context). Geraadpleegd op 18 juni 2020, van https://towardsdatascience.com/javascript-context-this-keyword-9a78a19d5786
