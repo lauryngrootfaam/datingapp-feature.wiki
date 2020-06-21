@@ -48,6 +48,7 @@ console.log(bericht); // Error: bericht is not defined
 ```
 
 ``` 
+**eigen gemaakt voorbeeld function scope**
 //zelfgemaakte code
 function printName (){
     var name = "Lauryn"
@@ -72,6 +73,20 @@ var bericht = 'Hello Lauryn';`
 
 ```
 
+**eigen gemaakte voorbeeld global scope**
+```
+   //eigen gemaakte code
+    
+    var age = 20;
+    var name = 'Lauryn'
+    function users {
+        console.log("Ik ben" + name + " en ik ben " + age + " jaar oud.")
+   }
+
+   users(); //je krijgt de output: Ik ben Lauryn en ik ben 20 jaar oud.
+
+```
+
 Door dat de variabele _bericht_ wordt buiten een functie (en buiten de functie readBericht) gedeclareerd. Daarom kan je deze variabele lokaal in een functie gebruiken. Dit is ook waarom de functie readBericht de value van de variabele bericht terug geeft. Variabelen die binnen het globale scope worden gedeclareerd, worden Global Variables genoemd, deze variabelen zijn toegankelijk vanuit elk bereik.
 
 #### Lexical Scope
@@ -90,6 +105,22 @@ function outerFunc() {`
 `}`
 `outerFunc(); // 'Hello lau'
 ```
+**eigen gemaakte voorbeeld lexical scope**
+```
+ //eigen gemaakte code
+      function buitensteFunctie() {
+	  
+      var name = "Lauryn"
+	  console.log(age) //krijgt undefined bij aan aanroepen functie
+
+	  function innerfunction() {
+		var age = 20
+        console.log(name) //krijgt output: Lauryn bij aanroepen functie
+	}
+}  
+
+```
+
 ![tabel](https://github.com/lauryngrootfaam/datingapp-feature/blob/master/afbeeldingen-project/tabel.png)
 
 ### Uitzonderingen scopes
