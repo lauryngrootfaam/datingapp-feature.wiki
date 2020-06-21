@@ -36,8 +36,40 @@ console.log(bericht); // Error: bericht is not defined
 `
 Als je de functie call() aanroept krijg je de console.log(bericht) terug met value "Make a call". Bij de tweede console.log(bericht) krijgen we geen value terug. Dit komt door dat de variabele _bericht_ die hij probeert op te halen niet bestaat buiten de functie call. De variabele bericht bestaat niet buiten de functie, omdat de variabele binnen de functie (lokaal) wordt gedeclareerd.
 
-
 ### Global scope
+Bij globale scopes worden variabelen globaal geconstateerd. Door dat ze globaal geconstateerd zijn, zijn ze toegankelijk voor alle lokale scope.
+
+`
+var bericht = 'Hello Lauryn';
+function readBericht() {
+   console.log(bericht);
+}
+readBericht(); // 'Hello Lauryn'
+
+`
+Door dat de variabele _bericht_ wordt buiten een functie (en buiten de functie readBericht) gedeclareerd. Daarom kan je deze variabele lokaal in een functie gebruiken. Dit is ook waarom de functie readBericht de value van de variabele bericht terug geeft. Variabelen die binnen het globale scope worden gedeclareerd, worden Global Variables genoemd, deze variabelen zijn toegankelijk vanuit elk bereik.
+
+#### Lexical Scope
+Bij een lexical scope gaat het om functie in functies. Bij dit geldt dat als de variabele wordt gedeclareerd in de buitenste functie (globaal), dan mag dezelfde variabele gebruikt worden in de inner functie (de functie binnen de buitenste functie). Andersom kunnen variabelen die gedeclareerd worden in de inner functie niet in de buitenste functie gebruikt aangeroepen worden (lokaal).
+
+ `function outerFunc() {`
+   `var bericht = 'Hello lau';`
+   
+   `function innerFunc() {`
+      `console.log(bericht);`
+   `}`
+   
+   `innerFunc();`
+`}`
+`outerFunc(); // 'Hello lau'`
+
+### Uitzonderingen scopes
+1. Declareren van variabelen met ' var'binnen een for-loop
+2. Function parameters scope
+3. Declaring function inside code blocks
+4.  Variable scope in a try-catch block
+
+
 
 ## Bronnen
 * Senaratne, R. (2020, 18 mei). Everything You Need to Know About JavaScript Scope - Frontend Weekly. Geraadpleegd van https://medium.com/front-end-weekly/get-familiar-with-javascript-scope-c62f76348b82
