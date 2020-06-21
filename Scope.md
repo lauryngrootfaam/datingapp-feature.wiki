@@ -10,11 +10,14 @@ Variabelen die alleen op een specifieke plek gebruikt kunnen worden in de code b
 Block scopes zijn (dus locale scopes) code blokken met conditions, loops of eigenlijk alle code blokken waar je curly barckets ziet {}. In block scopes kan je `let` en `const` gebruiken.
 
 **voorbeeld block scope**
-`if (eenConditie) { 
+
+`
+if (eenConditie) { 
    const bericht= 'Hallo Lauryn'; 
    console.log (bericht); // 'Hallo Lauryn' 
 } 
-console.log (bericht); // ReferenceError`
+console.log (bericht); // ReferenceError
+`
 
 Bij de eerste console.log wordt het bericht "Hallo Lauryn" wel geprint, omdat het local staat (binnen de functie)
 De tweede console.log wordt niet geprint, omdat de console.log buiten de if-statement staat en dus niet meer local gedefinieerd staat.
