@@ -25,6 +25,7 @@ De tweede console.log wordt niet geprint, omdat de console.log buiten de if-stat
 
 #### Function Scope
 Bij functies scopes gaat het om variabelen die gedeclareerd worden.
+
 **voorbeeld function scope** 
 ```
 function call() {
