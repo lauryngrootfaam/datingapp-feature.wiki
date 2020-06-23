@@ -34,7 +34,7 @@ Ik heb er uiteindelijk voor gekozen om bcrypt te gebruiken, omdat bycrypt van de
 4. Ik heb toen bcrypt geïnstaleerd met `npm install bcrypt` en in mijn document gerequired
 5. De code van NPM herschreven en toegepast op mijn project.
 
-## eindresultaat
+## Eindresultaat
 **Wachtwoord die niet encrypt is**
 ![not encrypted example](https://github.com/lauryngrootfaam/datingapp-feature/blob/master/afbeeldingen-project/Schermopname%20(148).png)
 
