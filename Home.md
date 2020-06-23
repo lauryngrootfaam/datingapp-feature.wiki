@@ -1,5 +1,5 @@
 Welcome to the datingapp-feature wiki!
-Mijn static website : https://lauryngrootfaam.github.io/datingapp-feature/static/
+Mijn static website : https://lauryngrootfaam.github.io/datingapp-feature/static/index.html
 
 # Frontend
 _A1_
