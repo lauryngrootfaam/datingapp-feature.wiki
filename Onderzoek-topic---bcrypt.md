@@ -19,6 +19,7 @@ Ik heb de volgende packages bekeken:
 (en nog meer)
 
 ## Waarom bcrypt?
+![bcrypt NPM](https://github.com/lauryngrootfaam/datingapp-feature/blob/master/afbeeldingen-project/Schermopname%20(150).png)
 Ik heb er uiteindelijk voor gekozen om bcrypt te gebruiken, omdat bycrypt van de onderzochte packages de meest gebruikte package was. Daarnaast is de kwaliteit van bcrypt ook hoog, volgens de NPM-website. Ook snapte ik de voorbeeld code op de NPM website en heb ik meerdere video's gekekenen waar bcrypt gebruikt is.
 
 **Voordelen**
