@@ -36,12 +36,12 @@ Ik heb er uiteindelijk voor gekozen om bcrypt te gebruiken, omdat bycrypt van de
 5. De code van NPM herschreven en toegepast op mijn project.
 
 ## Eindresultaat
-**Wachtwoord die niet encrypt is**
+**Wachtwoord dat niet encrypt is**
 ![not encrypted example](https://github.com/lauryngrootfaam/datingapp-feature/blob/master/afbeeldingen-project/Schermopname%20(148).png)
 
 Je ziet in het bovenstaande voorbeeld dat je het wachtwoord van de gebruiker gewoon kan zien in de database.
 
-**Wachtwoord die wel encrypt is**
+**Wachtwoord dat wel encrypt is**
 ![exmample encrypt](https://github.com/lauryngrootfaam/datingapp-feature/blob/master/afbeeldingen-project/Schermopname%20(147).png)
 
 Nu de code encrypted is zie je een willekeurige string. Dit is dus een stuk veiliger
