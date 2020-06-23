@@ -15,7 +15,7 @@ Ik heb de volgende packages bekeken:
 * mongoose-bcrypt
 * happn-password-hash-and-salt
 * scrypt
-*nodejs-password
+* nodejs-password
 (en nog meer)
 
 ## Waarom bcrypt?
