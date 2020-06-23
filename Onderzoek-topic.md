@@ -7,7 +7,7 @@ _Hash the passwords you store in the database_
 
 ## Waarom bcrypt?
 
-##Hoe heb ik het aangepakt?
+## Hoe heb ik het aangepakt?
 
 
 
