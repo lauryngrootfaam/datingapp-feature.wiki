@@ -12,7 +12,8 @@ _A1_
 
 # Backend
 _A2_
-* [Onderzoek topic](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Onderzoek-topic)
+
+[Onderzoek topic](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Onderzoek-topic---bcrypt)
 
 # Project tech
 * [Benchmark](https://github.com/lauryngrootfaam/datingapp-feature/wiki/Benchmarking)
