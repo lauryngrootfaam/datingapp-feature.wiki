@@ -28,6 +28,12 @@ Ik heb er uiteindelijk voor gekozen om bcrypt te gebruiken, omdat bycrypt van de
 * Goede bronnen
 * Goede maintenance
 
+## salt
+Voor dat ik bcrypt kon gebruiken moest ik het begrip salt begrijpen. 
+_In cryptography, a salt is random data that is used as an additional input to a one-way function that hashes data, a password or passphrase. Salts are used to safeguard passwords in storage. _
+
+In mijn eigen woorden is salt het omzetten van plain text naar een willekeurige key. Voordat een wachtwoord gehasht wordt, wordt het wachtwoord omgezet in een salt value. Ik gebruik zelf in mijn code de variabele `var saltRounds = 10;`. saltRounds staat voor hoeveel werk het kost om een password te hashen. De default waarde is tien. Hoe hoger de value van saltRounds is, hoe langzamer hij het wachtwoord hasht.
+
 ## Hoe heb ik het aangepakt?
 1. Ik heb eerst heel veel research gedaan (door artikelen en de NPM-website te lezen en video's gekeken)
 2. Vervolgens heb ik gekeken naar waar het in de code toegepast zou kunnen worden
